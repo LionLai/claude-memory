@@ -3,10 +3,10 @@
 # Claude Code 記憶系統 — 一鍵安裝
 #
 # 使用方式：
-#   curl -fsSL https://raw.githubusercontent.com/你的帳號/claude-memory/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/lionlai/claude-memory/main/install.sh | bash
 #
 # 或先 clone 再安裝：
-#   git clone https://github.com/你的帳號/claude-memory.git
+#   git clone https://github.com/lionlai/claude-memory.git
 #   cd claude-memory && ./install.sh
 # ============================================================
 
@@ -14,7 +14,7 @@ set -e
 
 CLAUDE_DIR="$HOME/.claude"
 TEMPLATE_DIR="$CLAUDE_DIR/templates"
-REPO_URL="https://github.com/你的帳號/claude-memory"
+REPO_URL="https://github.com/lionlai/claude-memory"
 TMP_DIR=$(mktemp -d)
 
 # 顏色
@@ -32,7 +32,7 @@ echo ""
 # ----------------------------------------
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}" 2>/dev/null)" && pwd 2>/dev/null || echo "")"
 
-if [ -f "$SCRIPT_DIR/CLAUDE.md" ] && [ -d "$SCRIPT_DIR/conventions" ]; then
+if [ -f "$SCRIPT_DIR/config/CLAUDE.md" ] && [ -d "$SCRIPT_DIR/conventions" ]; then
   # 本地執行（已 clone）
   SOURCE_DIR="$SCRIPT_DIR"
   echo "📁 偵測到本地 repo，從本地安裝..."
@@ -73,7 +73,7 @@ mkdir -p "$CLAUDE_DIR"
 mkdir -p "$TEMPLATE_DIR"
 
 echo "📝 安裝全域設定..."
-cp "$SOURCE_DIR/CLAUDE.md" "$CLAUDE_DIR/CLAUDE.md"
+cp "$SOURCE_DIR/config/CLAUDE.md" "$CLAUDE_DIR/CLAUDE.md"
 
 echo "📝 安裝規範檔案..."
 cp "$SOURCE_DIR/conventions/db-conventions.md" "$CLAUDE_DIR/db-conventions.md"

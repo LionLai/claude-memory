@@ -5,13 +5,13 @@
 ## 一鍵安裝
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/你的帳號/claude-memory/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/lionlai/claude-memory/main/install.sh | bash
 ```
 
 或者 clone 後安裝：
 
 ```bash
-git clone https://github.com/你的帳號/claude-memory.git
+git clone https://github.com/lionlai/claude-memory.git
 cd claude-memory && ./install.sh
 ```
 
@@ -67,7 +67,7 @@ cd claude-memory && ./install.sh
                                │
               ┌────────────────┼────────────────┐
               │                │                │
-     ┌────────┴───┐   ┌───────┴────┐   ┌───────┴────┐
+     ┌────────┴────┐   ┌───────┴────┐   ┌───────┴────┐
      │  專案 A     │   │  專案 B     │   │  專案 C     │
      │  CLAUDE.md  │   │  CLAUDE.md  │   │  CLAUDE.md  │
      │  @nextjs    │   │  @nuxtjs    │   │  @nextjs    │
